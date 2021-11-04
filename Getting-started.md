@@ -1,5 +1,5 @@
 So, let's go.
-`
+```
 public class GuiTest extends ExtendedGuiScreen {
 
     @Override
@@ -7,4 +7,4 @@ public class GuiTest extends ExtendedGuiScreen {
         // here we start building
     }
 }
-`
+```
