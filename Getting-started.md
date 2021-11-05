@@ -1,10 +1,10 @@
 So, let's go.
 
-_Note: In this tutorial I will explain how to deal with existing adapters, which are Minecraft Forge adapters. Dealing with your own adapters can be different._
-
 The '(!!)' mark is placed near the most important thoughts(such as key features or most common mistakes)
 
 # Chapter 1. GUI class
+
+_Note: In this chapter I will explain how to deal with existing adapters, which are Minecraft Forge adapters. Dealing with your own adapters can be different._
 
 Firstly, we need main class. Built-in adapters provides three classes for it: `ExtendedGui`, `ExtendedGuiScreen` and `ExtendedGuiContainer`, which are adapters to `Gui`, `GuiScreen` and `GuiContainer` respectively. It contains some additional methods to interact with GuiLib,  I should see at `ExtendedGuiScreen`, using others should be the same.
 ```java
