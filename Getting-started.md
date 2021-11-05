@@ -1,6 +1,6 @@
 So, let's go.
 
-_Note: In this tutorial I should explain how to deal with existing adapters, which are Minecraft Forge adapters. Dealing with your own adapters can be different._
+_Note: In this tutorial I will explain how to deal with existing adapters, which are Minecraft Forge adapters. Dealing with your own adapters can be different._
 
 # Chapter 1. GUI class
 
