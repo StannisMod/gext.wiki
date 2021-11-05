@@ -8,7 +8,7 @@ We introduce graphics components - objects describing view. All API constructed 
 ## Key features:
 * Uniform API - extracted general graphics components' methods
 * Containers - you can(and should) use relative coordinates everywhere. Creating context-free code is awesome!
-* Declarative-styled GUI constructio) code - no boilerplate, just content
+* Declarative-styled GUI construction code - no boilerplate, just content
 * Modular components structure. Combine pieces to build your dream!
 * Component drawing isolation - broken render can't break another
 * Clipping enabled by default - we use glScissor mechanism to clip drawing area and fully isolate components' rendering apart
