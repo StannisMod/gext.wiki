@@ -33,7 +33,7 @@ Label's builder contains additional methods for extended properties. It seems yo
 # Chapter 3. Let's compose!
 
 The first key feature of the layout engine is what? relative positioning. Let's do it!
-GuiLib provides some components called 'layouts'. It implements `IGraphicsLayout` interface, so you can look up it's API.
+GuiLib provides components called 'layouts'. It implements `IGraphicsLayout` interface, so you can look up for it's API.
 In simple words, these components can consume other components and transform it according to self rules(for example, coordinates).
 
 Now we have this:
@@ -47,11 +47,11 @@ Containers itself can be created by the same way as other graphics components. F
 
 Great! Now we can simply add component:
 ```java
-container.addComponent(<depth>, <component>)
+container.addComponent(depth, component)
 ```
 This is adding to self-created container. In root container (Extended*) different method should be used:
 ```java
-add(<depth>, <component>)
+add(depth, component)
 ```
 or
 ```java
