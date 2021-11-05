@@ -2,7 +2,7 @@ So, let's go.
 
 _Note: In this tutorial I will explain how to deal with existing adapters, which are Minecraft Forge adapters. Dealing with your own adapters can be different._
 
-_The '(!!)' mark is placed near the most important thoughts(such as key features or most common mistakes)_
+The '(!!)' mark is placed near the most important thoughts(such as key features or most common mistakes)
 
 # Chapter 1. GUI class
 
