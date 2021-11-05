@@ -32,6 +32,31 @@ Label's builder contains additional methods for extended properties. It seems yo
 
 # Chapter 3. Let's compose!
 
+The first key feature of the layout engine is what? relative positioning. Let's do it!
+GuiLib provides some components called 'layouts'. It implements `IGraphicsLayout` interface, so you can look up it's API.
+In simple words, these components can consume other components and transform it according to self rules(for example, coordinates).
+
+Now we have this:
+* BasicLayout - a very basic layout, that does _completely nothing_ with components, except assigning ID. All layouts inherit this behaviour.
+* GPanel - adds ability to assign scrollbars. This enables scrolling the content.
+* GGrid - places components in grid. Grid parameters should be passed in constructor.
+* GList - places components in line. Horisontal or vertical - should be passed in constructor.
+* GTabPanel - a list that manages the content of the other container
+
+Containers itself can be created by the same way as other graphics components. For details see Chapter 2.
+
+Great! Now we can simply add component:
+```java
+container.addComponent(<depth>, <component>)
+```
+This is adding to self-created container. In root container (Extended*) different method should be used:
+```java
+add(<depth>, <component>)
+```
+or
+```java
+add(component) // equivalent to add(0, component) 
+```
 
 # Chapter 4. Creating new component
 
