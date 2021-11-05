@@ -19,7 +19,7 @@ public class GuiTest extends ExtendedGuiScreen {
 
 # Chapter 2. Constructing components
 
-GuiLib provides builders as the easiest solution to control GUI content. Class `Graphics` contains static methods to provide builders. It's designed to make simplest syntax with high customization. 
+GuiLib provides builders as the easiest solution to control GUI content. Class `Graphics` contains static methods to provide builders. It's designed to make simple syntax with high customization. 
 
 For example, this code constructs plain label:
 ```java
