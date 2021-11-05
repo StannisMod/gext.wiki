@@ -3,6 +3,8 @@ Welcome to the GuiLib wiki!
 GuiLib is a project that provides uniform API for graphics user interfaces.
 To maintain some functionality used in core we are using Adapters API, which is placed in `com.github.quarter.gui.lib.api.adapter`. Implementing it means porting GuiLib to the corresponding platform.
 
+We introduce graphics components - objects describing view. 
+
 ## Key features:
 * Uniform API - extracted general graphics components' methods
 * Containers - you can(and should) use relative coordinates everywhere. Creating context-free code is awesome!
