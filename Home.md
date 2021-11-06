@@ -1,7 +1,7 @@
-Welcome to the GuiLib wiki!
+Welcome to the GExt wiki!
 
-GuiLib is a project that provides uniform API for graphics user interfaces.
-To maintain some functionality used in core we are using Adapters API, which is placed in `com.github.quarter.gui.lib.api.adapter`. Implementing it means porting GuiLib to the corresponding platform.
+GExt is a project that provides uniform API for graphics user interfaces.
+To maintain some functionality used in core we are using Adapters API, which is placed in `com.github.quarter.gext.api.adapter`. Implementing it means porting GExt to the corresponding platform.
 
 We introduce graphics components - objects describing view. All API constructed around it and maintain it. The root API for it located at `IGraphicsComponent` interface.
 
