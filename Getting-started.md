@@ -6,7 +6,7 @@ The '(!!)' mark is placed near the most important thoughts(such as key features 
 
 _Note: In this chapter I will explain how to deal with existing adapters, which are Minecraft Forge adapters. Dealing with your own adapters can be different._
 
-Firstly, we need main class. Built-in adapters provides three classes for it: `ExtendedGui`, `ExtendedGuiScreen` and `ExtendedGuiContainer`, which are adapters to `Gui`, `GuiScreen` and `GuiContainer` respectively. It contains some additional methods to interact with GuiLib,  I should see at `ExtendedGuiScreen`, using others should be the same.
+Firstly, we need main class. Built-in adapters provides three classes for it: `ExtendedGui`, `ExtendedGuiScreen` and `ExtendedGuiContainer`, which are adapters to `Gui`, `GuiScreen` and `GuiContainer` respectively. It contains some additional methods to interact with GExt,  I should see at `ExtendedGuiScreen`, using others should be the same.
 ```java
 public class GuiTest extends ExtendedGuiScreen {
 
@@ -19,7 +19,7 @@ public class GuiTest extends ExtendedGuiScreen {
 
 # Chapter 2. Constructing components
 
-GuiLib provides builders as the easiest solution to control GUI content. Class `Graphics` contains static methods to provide builders. It's designed to make simple syntax with high customization. 
+GExt provides builders as the easiest solution to control GUI content. Class `Graphics` contains static methods to provide builders. It's designed to make simple syntax with high customization. 
 
 For example, this code constructs plain label:
 ```java
@@ -33,7 +33,7 @@ Label's builder contains additional methods for extended properties. It seems yo
 # Chapter 3. Let's compose!
 
 The first key feature of the layout engine is what? relative positioning. Let's do it!
-GuiLib provides components called 'layouts'. It implements `IGraphicsLayout` interface, so you can look up for it's API.
+GExt provides components called 'layouts'. It implements `IGraphicsLayout` interface, so you can look up for it's API.
 In simple words, these components can consume other components and transform it according to self rules(for example, coordinates).
 
 Now we have this:
