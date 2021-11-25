@@ -12,46 +12,64 @@ component = Graphics.<component_name>
     .placeAt(...)
     .build();
 ```
+# Main
+_A couple of bright_
+Independent components that could be used directly int the user interface.
 
 ## GLabel
 
-Just a plain single-line text on the screen. 
+Just a plain single-line text on the screen. In the other words, the string API adaptation.
 
 Additionally: color, custom font renderer, text scale, is string should be centered.
 
 ## GButton
 
-Represents clickable button. Action and label can be attached.
+Represents clickable button. Label and action to each mouse button can be attached. Additionally, you can set texture mapping that should be displayed at the background of the button.
 
 ## GRadioButton
 
-// TODO
+Shows a list of points, but only one can be selected. The size of checkbox and interval between lines can be specified.
 
 ## GImage
 
-// TODO
+Plain image API adaptation. In addition to the basic settings, you can only specify the image.
 
 ## GBackground
 
-// TODO
+Represents GUI background drawn according to style rules. Border and corner thickness should be set.
 
 ## GCheckBox
 
-// TODO
+Just a plain checkbox implementation. It will show checkbox and user can tick it and untick.
 
 ## GProgressBar
 
-// TODO
+General implementation of progress bar. You can set and get progress in format: float number from 0 to 1.
 
 ## GTextPanel
 
-// TODO
+Represents user-immutable multiline text box. Provides methods for working with text, but doesn't support keybindings.
+Supported features:
+ * working with content from code
+ * selection by mouse dragging
+ * copying selected content
+ * content wrapping(computing the size of the content and expanding panel to cover it)
+
+Text panel is first really complex component developer on the GExt platform. And of course, it has many parameters that you can set:
+ * generally, text
+ * internal offsets
+ * enable/disable selection
+ * custom renderer
+ * text scale
+ * etc.
+
 
 ## GTextBox
 
 // TODO
 
 # Controls
+_A darker one_
 
 ## GScroll*
 
