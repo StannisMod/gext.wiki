@@ -14,6 +14,7 @@ component = Graphics.<component_name>
 ```
 # Main
 _A couple of bright_
+
 Independent components that could be used directly int the user interface.
 
 ## GLabel
