@@ -56,7 +56,7 @@ Supported features:
  * copying selected content
  * content wrapping(computing the size of the content and expanding panel to cover it)
 
-Text panel is first really complex component developer on the GExt platform. And of course, it has many parameters that you can set:
+Text panel is first really complex component developed on the GExt platform. And of course, it has many parameters that you can set:
  * generally, text
  * internal offsets
  * enable/disable selection
