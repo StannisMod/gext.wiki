@@ -83,7 +83,7 @@ public @NotNull IGraphicsLayout<IGraphicsComponent> layout() {
     return layout; // your root container here
 }
 ```
-*Note: Creating the root `IGraphicsLayout` instance(layout component) and returning it in the corresponding method should be good solution. Now we using it in default adapters, where you can see an example*
+*Note: Creating the root `IGraphicsLayout` instance(layout component) and returning it in the corresponding method should be a good solution. Now we using it in default adapters, where you can see an example*
 
 You can specify the GUI structure in `initLayout()` method, which `IRootLayout` interface also provides for you.
 
