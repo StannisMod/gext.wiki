@@ -60,7 +60,9 @@ add(component) // equivalent to add(0, component)
 
 # Chapter 4. Creating new component
 
-// TODO
+_Oh, you are still alive..._
+
+Creating new component is simple - every class implements `IGraphicsComponent` interface becomes a graphics component. But in practice extening `GBasic` class is more suitable - it contains a very basic default implementation of an empty graphics component. Then you can override some of plenty functions in it to get functionality that you need. You can find information about API in package `com.github.quarter.gext.api`.
 
 # Chapter 5. Creating root layout
 
