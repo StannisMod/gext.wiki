@@ -66,7 +66,26 @@ Creating new component is simple - every class implements `IGraphicsComponent` i
 
 # Chapter 5. Creating root layout
 
-// TODO
+_You are so strong..._
+
+Ok, now you are looking for an integration of your abstraction to GExt layouts. Let's get it! 
+
+Firstly, create an extension of your GUI class(for example, `Gui`) and implement `IRootLayout` interface:
+```java
+public class ExtendedGui extends Gui implements IRootLayout {
+    // some code here
+}
+```
+Secondly, implement method provided by interface:
+```java
+@Override
+public @NotNull IGraphicsLayout<IGraphicsComponent> layout() {
+    return layout; // your root container here
+}
+```
+*Note:* Creating the root `IGraphicsLayout` instance(layout component) and returning it in the corresponding method should be good solution. Now we using it in default adapters, where you can see an example.
+
+You can specify the GUI structure in `initLayout()` method, which `IRootLayout` interface also provides for you.
 
 # Chapter 6. Writing an adapter
 
