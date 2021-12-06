@@ -67,15 +67,29 @@ Text panel is first really complex component developed on the GExt platform. And
 
 ## GTextBox
 
-// TODO
+Represents fully mutable multiline text box and extends GTextPanel. 
+
+Note: this component is still in beta. Some functions can behave wrongly. Please submit fatal errors on GitHub.
+
+Supported features:
+ * basic text editing
+ * working with transfer buffer (Ctrl+C, Ctrl+V)
+ * selection by Shift + arrows
+ * advanced navigation (arrows in selection, Home-End, PageUp-PageDown)
+
+Coming soon:
+ * editing history (Ctrl+Z, Ctrl+Shift+Z)
+ * scrolling feature
 
 # Controls
 _A darker one_
 
+Components generally without self graphics representation. It defines some behaviour around of management other components.
+
 ## GScroll*
 
-// TODO
+Enables scrolling on supported components when attaching to it.
 
 ## GSelector
 
-// TODO
+Controls selection process on targeted component.
