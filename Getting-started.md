@@ -33,7 +33,7 @@ Label's builder contains additional methods for extended properties. It seems yo
 # Chapter 3. Let's compose!
 
 The first key feature of the layout engine is what? relative positioning. Let's do it!
-GExt provides components called 'layouts'. It implements `IGraphicsLayout` interface, so you can look up for [it's API](https://github.com/StannisMod/gext/blob/master/api/src/main/java/com/github/quarter/gext/api/IGraphicsLayout.java).
+GExt provides components called 'layouts'. It implements `IGraphicsLayout` interface, so you can look up for [it's API](https://github.com/StannisMod/gext/blob/master/api/src/main/java/com/github/stannismod/gext/api/IGraphicsLayout.java).
 In simple words, these components can consume other components and transform it according to self rules(for example, coordinates).
 
 Now we have this:
@@ -62,7 +62,7 @@ add(component) // equivalent to add(0, component)
 
 _Oh, you are still alive..._
 
-Creating new component is simple - every class implements `IGraphicsComponent` interface becomes a graphics component. But in practice extening `GBasic` class is more suitable - it contains a very basic default implementation of an empty graphics component. Then you should override some of plenty functions in it to get functionality that you need. You can find information about API in package [`com.github.quarter.gext.api`](https://github.com/StannisMod/gext/tree/master/api/src/main/java/com/github/quarter/gext/api).
+Creating new component is simple - every class implements `IGraphicsComponent` interface becomes a graphics component. But in practice extening `GBasic` class is more suitable - it contains a very basic default implementation of an empty graphics component. Then you should override some of plenty functions in it to get functionality that you need. You can find information about API in package [`com.github.stannismod.gext.api`](https://github.com/StannisMod/gext/tree/master/api/src/main/java/com/github/stannismod/gext/api).
 
 # Chapter 5. Creating root layout
 
