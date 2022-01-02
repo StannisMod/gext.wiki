@@ -51,7 +51,7 @@ container.addComponent(depth, component)
 ```
 This is adding to self-created container. In root container (Extended*) different method should be used:
 ```java
-add(depth, component)
+add(depth, component) // depth is the z-coordinate(screen-orthogonate). You should assign higher values to place component to the top level. This affects only display things, no mouse events and so on.
 ```
 or
 ```java
